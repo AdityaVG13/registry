@@ -2333,6 +2333,36 @@
           "urls": [
             "https://github.com/MarrowMC/registry/releases/download/clots-xnet-0.0.3-fad9f24e036a/xnet-0.0.3-windows-x86_64.clot"
           ]
+        },
+        {
+          "kind": "clot-macos-arm64",
+          "blake3": "d08c4b98b800c0d927eb7490ba9032d4a6eea57230c9216d05bc64df7b2f9bb9",
+          "size": 3239552,
+          "sdk_schema_hash": "0xFAD9F24E036A4D1F",
+          "sdk_op_counts": [
+            50,
+            29,
+            4,
+            22,
+            8,
+            184,
+            133,
+            272,
+            288,
+            7,
+            24,
+            23,
+            9,
+            11,
+            5,
+            6,
+            9
+          ],
+          "bmod_abi": 4,
+          "marrow_version": "0.3.33",
+          "urls": [
+            "https://github.com/MarrowMC/registry/releases/download/clots-xnet-0.0.3-fad9f24e036a/xnet-0.0.3-macos-arm64.clot"
+          ]
         }
       ]
     },
